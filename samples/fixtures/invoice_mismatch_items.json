@@ -1,0 +1,18 @@
+{
+  "doc_type": "invoice",
+  "vendor_name": "Apotek Dago Farma",
+  "invoice_number": "INV-2026-014",
+  "issue_date": "2026-12-05",
+  "currency": "IDR",
+  "subtotal": "300.000",
+  "tax": "0",
+  "total": "300.000",
+  "items": [
+    {
+      "description": "Antibiotik Generik",
+      "quantity": 2,
+      "unit_price": "100.000",
+      "amount": "200.000"
+    }
+  ]
+}

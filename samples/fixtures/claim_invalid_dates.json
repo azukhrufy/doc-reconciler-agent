@@ -1,0 +1,9 @@
+{
+  "doc_type": "medical_claim",
+  "claim_id": "CLM-99",
+  "patient_ref": "PAT-ANON-02",
+  "admission_date": "2026-12-10",
+  "discharge_date": "2026-12-08",
+  "currency": "IDR",
+  "claimed_amount": "2.500.000"
+}

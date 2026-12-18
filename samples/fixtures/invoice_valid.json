@@ -1,0 +1,18 @@
+{
+  "doc_type": "invoice",
+  "vendor_name": "PT Lab Sehat Sentosa",
+  "invoice_number": "INV-2026-001",
+  "issue_date": "2026-12-01",
+  "currency": "IDR",
+  "subtotal": "500.000",
+  "tax": "55.000",
+  "total": "555.000",
+  "items": [
+    {
+      "description": "Pemeriksaan Darah Lengkap",
+      "quantity": 1,
+      "unit_price": "500.000",
+      "amount": "500.000"
+    }
+  ]
+}

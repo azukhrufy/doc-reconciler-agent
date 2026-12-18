@@ -1,0 +1,10 @@
+{
+  "doc_type": "invoice",
+  "vendor_name": "Klinik Sehat",
+  "invoice_number": "INV-101",
+  "issue_date": "2026-12-01",
+  "currency": "Rp",
+  "subtotal": "1.000.000",
+  "tax": "110.000",
+  "total": "1.100.000"
+}
